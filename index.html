@@ -1,0 +1,33 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>HabitGrid Win</title>
+    <style>
+      :root { --bg: #0b1220; --card: #0f172a; --muted: #94a3b8; --fg: #e2e8f0; --accent: #22c55e }
+      html, body, #root { height: 100%; margin:0; }
+      body { background: var(--bg); color: var(--fg); font-family: ui-sans-serif,system-ui,Segoe UI,Roboto,Helvetica,Arial,Apple Color Emoji,Segoe UI Emoji; }
+      .btn { background:#1f2937; padding:.6rem 1rem; border-radius:12px; border:1px solid #334155; cursor:pointer }
+      .btn:hover { filter: brightness(1.1) }
+      .card { background: var(--card); border:1px solid #1e293b; border-radius:16px; padding:16px; box-shadow: 0 10px 30px rgba(0,0,0,0.25) }
+      input, select { background:#0b1220; color:var(--fg); border:1px solid #334155; padding:.5rem .6rem; border-radius:10px }
+      .grid { display:grid; gap:12px; grid-template-columns: 320px 1fr }
+      .heat { display:grid; grid-template-columns: repeat(53, 12px); grid-auto-rows: 12px; gap:3px; }
+      .cell { width:12px; height:12px; border-radius:2px; background:#1f2937; }
+      .cell.v1 { background:#22c55e }
+      .cell.v0 { background:#ef4444 }
+      .cell.v2 { background:#64748b }
+      .habits { display:flex; gap:8px; flex-wrap:wrap }
+      .pill { padding:.35rem .6rem; border:1px solid #334155; border-radius:999px; cursor:pointer; background:#0b1220 }
+      .pill.active { background:#111827 }
+      .row { display:flex; align-items:center; gap:10px }
+      .muted { color: var(--muted) }
+      .title { font-size: 20px; font-weight: 700 }
+    </style>
+  </head>
+  <body>
+    <div id="root"></div>
+    <script type="module" src="/src/main.tsx"></script>
+  </body>
+</html>
